@@ -1,6 +1,7 @@
 ## Dialog Interactive
 
-For full customization data in ViewController you need implement `SPRequestPermissionDialogInteractiveDataSourceInterface` and implement all functions. All comment you can find in class
+For full customization data in ViewController you need implement `SPRequestPermissionDialogInteractiveDataSourceInterface` and implement all functions:
+
 
 ```swift
 class DataSource: SPRequestPermissionDialogInteractiveDataSourceInterface {
