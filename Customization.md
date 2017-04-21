@@ -25,7 +25,11 @@ class DataSource: SPRequestPermissionDialogInteractiveDataSource {
 Then you should init Assistant with this DataSource class:
 
 ```swift
-let assistant = SPRequestPermissionAssistant.modules.dialog.interactive.create(with: [.Camera], dataSourceForController: DataSource())
+SPRequestPermission.dialog.interactive.present(
+    on: self,
+    with: [.Camera],
+    dataSource: DataSource()
+)
 ```
 
 ## Native
