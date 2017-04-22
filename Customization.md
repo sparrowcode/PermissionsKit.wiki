@@ -27,7 +27,7 @@ Then you should init Assistant with this DataSource class:
 ```swift
 SPRequestPermission.dialog.interactive.present(
     on: self,
-    with: [.Camera],
+    with: [.сamera],
     dataSource: DataSource()
 )
 ```
